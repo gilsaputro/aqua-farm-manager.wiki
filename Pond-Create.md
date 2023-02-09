@@ -67,6 +67,15 @@ curl --location --request POST 'http://localhost:32001/v1/ponds' \
     "message": "Farm Is Not Exists"
 }
 ```
+#### Farm is reach max number
+- Desc : Error when the move pond to max farm
+- Code : 200
+```json
+{
+    "code": 200,
+    "message": "Farm Already Have Max Ponds"
+}
+```
 #### Bad Request
 - Desc : Error when the json request is broken
 - Code : 400
