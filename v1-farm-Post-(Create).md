@@ -55,7 +55,7 @@ Code : 400
 }
 ```
 #### Bad Request
-Desc : Error when the json is broken
+Desc : Error when the json request is broken
 Code : 400
 ```json
 {
