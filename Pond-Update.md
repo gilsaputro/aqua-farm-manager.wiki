@@ -48,8 +48,8 @@ curl --location --request PUT 'http://localhost:32001/v1/ponds' \
         "id": 4,
         "name": "Pond 3",
         "capacity": 100,
-        "depth": 100,
-        "water_quality": 100,
+        "depth": 10,
+        "water_quality": 6,
         "species": "ikan mas 2",
         "farm_id": 4
     },
