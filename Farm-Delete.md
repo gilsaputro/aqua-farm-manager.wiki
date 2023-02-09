@@ -54,7 +54,7 @@ curl --location --request DELETE 'http://localhost:32001/v1/farms' \
 }
 ```
 #### Farm is Not Exists
-- Desc : Error when duplicate farm name
+- Desc : Error when farm is not exists
 - Code : 200
 ```json
 {
