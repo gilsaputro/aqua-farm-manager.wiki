@@ -20,8 +20,7 @@ area| area of farm | string | false | 2 KM
 #### Host
 - http://localhost:32001
 
-#### Request and Response
-Request Example : 
+#### Request Example
 ```curl
 curl --location --request POST 'http://localhost:32001/v1/farms' \
 --header 'Content-Type: application/json' \
@@ -33,10 +32,7 @@ curl --location --request POST 'http://localhost:32001/v1/farms' \
 }'
 ```
 
-Response Example : 
-
-
-#### List Possibilities Error
+#### List Possibilities Response
 #### Success
 Desc : Success
 code : 200
