@@ -61,7 +61,7 @@ curl --location --request PUT 'http://localhost:32001/v1/farms' \
 }
 ```
 #### Invalid Request
-- Desc : Error when farm name is empty or all additional param is empty
+- Desc : Error when farm name is empty or all additional param is not valid
 - Code : 400
 ```json
 {
