@@ -72,7 +72,7 @@ curl --location --request DELETE 'http://localhost:32001/v1/farms' \
 }
 ```
 #### Invalid Request
-- Desc : Error when farm name and farm idis empty
+- Desc : Error when farm name and farm id is not valid
 - Code : 400
 ```json
 {
