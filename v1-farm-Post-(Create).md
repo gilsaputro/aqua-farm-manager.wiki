@@ -34,6 +34,12 @@ curl --location --request POST 'http://localhost:32001/v1/farms' \
 ```
 
 Response Example : 
+
+
+#### List Possibilities Error
+#### Success
+Desc : Success
+code : 200
 ```json
 {
     "data": {
@@ -43,14 +49,12 @@ Response Example :
     "message": "success"
 }
 ```
-
-#### List Possibilities Error
 #### Duplicate Farm Name
-Desc : Error when duplicate farm name
-Code : 400
+Desc : Duplicate farm name
+Code : 200
 ```json
 {
-    "code": 400,
+    "code": 200,
     "message": "Farm Already Exists"
 }
 ```
