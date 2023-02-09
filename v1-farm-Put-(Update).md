@@ -22,8 +22,7 @@ area| area of farm | string | false | 2 KM
 #### Host
 - http://localhost:32001
 
-#### Request and Response
-Request Example : 
+#### Request Example 
 ```curl
 curl --location --request PUT 'http://localhost:32001/v1/farms' \
 --header 'Content-Type: application/json' \
@@ -35,7 +34,10 @@ curl --location --request PUT 'http://localhost:32001/v1/farms' \
 }'
 ```
 
-Response Example : 
+#### List Possibilities Response
+#### Success
+Desc : Success Response
+Code : 200
 ```json
 {
     "data": {
@@ -49,8 +51,6 @@ Response Example :
     "message": "success"
 }
 ```
-
-#### List Possibilities Error
 #### Bad Request
 Desc : Error when the json request is broken
 Code : 400
