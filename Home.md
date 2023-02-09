@@ -7,7 +7,7 @@
 The system will have the following components:
 - **Vault** : Will store the secrets for the passwords and usernames for the dependencies.
 - **API Endpoints** : Will handle the CRUD operations for the farms, ponds, and statistical information.
-- **Middleware** : Will receive requests from the API Endpoints, triggering the appropriate APIs and send messages to the tracking_event topic.
+- **Middleware** : When receive a requests it will activate the necessary APIs and send messages to the tracking_event topic.
 - **NSQ** : A message queue that will receive messages from the tracking_event topic.
 - **Consumer** : Will consume statistical messages from the tracking_event and store into Redis.
 - **Redis** : A data store that will store the statistical information for each API endpoint.
