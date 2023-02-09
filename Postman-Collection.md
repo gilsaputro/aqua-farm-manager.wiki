@@ -1,0 +1,407 @@
+# Postman Collection For Aquafarm Management System
+```json
+{
+	"info": {
+		"_postman_id": "8e0004c3-a8ec-4459-bd70-5d6792dd544a",
+		"name": "Aquafarm Management System",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Farm",
+			"item": [
+				{
+					"name": "Get",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"size\" : 20,\r\n    \"cursor\" : 1\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:32001/v1/farms",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "32001",
+							"path": [
+								"v1",
+								"farms"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Farm By Id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:32001/v1/farms/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "32001",
+							"path": [
+								"v1",
+								"farms",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create Farm",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Green Pastures\",\r\n    \"location\": \"California\",\r\n    \"owner\": \"Jane Doe\",\r\n    \"area\": \"7.5 Acres\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:32001/v1/farms",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "32001",
+							"path": [
+								"v1",
+								"farms"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Green Pastures\",\r\n    \"location\": \"California\",\r\n    \"owner\": \"Jane Doe\",\r\n    \"area\": \"7.5 Acres\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:32001/v1/farms",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "32001",
+							"path": [
+								"v1",
+								"farms"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete With Name",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n   \"name\": \"Green Pastures\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:32001/v1/farms",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "32001",
+							"path": [
+								"v1",
+								"farms"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete With Id",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"id\": 1\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:32001/v1/farms",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "32001",
+							"path": [
+								"v1",
+								"farms"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete With Dependencies",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:32001/v1/farms/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "32001",
+							"path": [
+								"v1",
+								"farms",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			],
+			"description": "Endpoint untuk manajemen data kebun"
+		},
+		{
+			"name": "Pond",
+			"item": [
+				{
+					"name": "Get",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"size\" : 20,\r\n    \"cursor\" : 1\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:32001/v1/ponds",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "32001",
+							"path": [
+								"v1",
+								"ponds"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get By Id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:32001/v1/ponds/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "32001",
+							"path": [
+								"v1",
+								"ponds",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Crystal Clear Pond\",\r\n    \"capacity\": 125,\r\n    \"depth\": 12,\r\n    \"water_quality\": 7,\r\n    \"species\": \"Gliding Carp\",\r\n    \"farm_id\": 1\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:32001/v1/ponds",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "32001",
+							"path": [
+								"v1",
+								"ponds"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Crystal Clear Pond\",\r\n    \"capacity\": 125,\r\n    \"depth\": 12,\r\n    \"water_quality\": 7,\r\n    \"species\": \"Gliding Carp\",\r\n    \"farm_id\": 1\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:32001/v1/ponds",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "32001",
+							"path": [
+								"v1",
+								"ponds"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete With Name",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Crystal Clear Pond\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:32001/v1/ponds",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "32001",
+							"path": [
+								"v1",
+								"ponds"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete With ID",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"id\" : 1\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:32001/v1/ponds",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "32001",
+							"path": [
+								"v1",
+								"ponds"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Stat",
+			"item": [
+				{
+					"name": "Check Stat API",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:32001/v1/stat",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "32001",
+							"path": [
+								"v1",
+								"stat"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
+```
