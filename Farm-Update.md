@@ -36,8 +36,8 @@ curl --location --request PUT 'http://localhost:32001/v1/farms' \
 
 #### List Possibilities Response
 #### Success
-Desc : Success Response
-Code : 200
+- Desc : Success Response
+- Code : 200
 ```json
 {
     "data": {
@@ -52,8 +52,8 @@ Code : 200
 }
 ```
 #### Bad Request
-Desc : Error when the json request is broken
-Code : 400
+- Desc : Error when the json request is broken
+- Code : 400
 ```json
 {
     "code": 400,
@@ -61,8 +61,8 @@ Code : 400
 }
 ```
 #### Invalid Request
-Desc : Error when farm name is empty or all additional param is empty
-Code : 400
+- Desc : Error when farm name is empty or all additional param is empty
+- Code : 400
 ```json
 {
     "code": 400,
@@ -70,8 +70,8 @@ Code : 400
 }
 ```
 #### Internal Server Error
-Desc : Error internal server process
-Code : 500
+- Desc : Error internal server process
+- Code : 500
 ```json
 {
     "code": 500,
