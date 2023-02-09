@@ -24,8 +24,8 @@ curl --location --request DELETE 'http://localhost:32001/v1/farms/3'
 
 #### List Possibilities Response
 #### Success
-Desc : Success
-code : 200
+- Desc : Success
+- Code : 200
 ```json
 {
     "data": {
@@ -41,8 +41,8 @@ code : 200
 }
 ```
 #### Farm Is Not Exists
-Desc : When the farm id is not exists
-Code : 200
+- Desc : When the farm id is not exists
+- Code : 200
 ```json
 {
     "code": 200,
@@ -50,8 +50,8 @@ Code : 200
 }
 ```
 #### Invalid Parameter Request
-Desc : Error when the request not int
-Code : 400
+- Desc : Error when the request not int
+- Code : 400
 ```json
 {
     "code": 400,
@@ -59,8 +59,8 @@ Code : 400
 }
 ```
 #### Internal Server Error
-Desc : Error internal server process
-Code : 500
+- Desc : Error internal server process
+- Code : 500
 ```json
 {
     "code": 500,
