@@ -5,14 +5,15 @@
 
 ### Architecture Overview
 The system will have the following components:
-- Vault: will store the secret of password and username for dependencies
-- API Endpoints: will handle the CRUD operations for farms and ponds and stat info
-- Middleware: will receive the requests from the API endpoints and trigger the APIs and send message to tracking_event
-- NSQ: a message queue that will receive messages from the middleware and store them for later consumption
-- Consumer: will consume message from tracking_event and store the message to Redis
-- Redis: a data store that will store the statistics for each API endpoint
-- Scheduler: will periodically backup data from Redis to PostgreSQL
-- PostgreSQL: will store the data for the farms, ponds, and stat metrics
+- **Vault** : Will store the secrets for the passwords and usernames for the dependencies.
+- **API Endpoints** : Will handle the CRUD operations for the farms, ponds, and statistical information.
+- **Middleware** : Will receive requests from the API Endpoints and trigger the appropriate APIs and send messages to the tracking_event topic.
+- **NSQ** : A message queue that will receive messages from the tracking_event topic.
+- **Consumer** : Will consume statistical messages from the tracking_event and store into Redis.
+- **Redis** : A data store that will store the statistical information for each API endpoint.
+- **PostgreSQL ** : Will store the data for the farms, ponds, and statistical metrics.
+- **Scheduler** : Will periodically backup data statistical  from Redis to PostgreSQL.
+- **Preventative System** : Before the machine starts and shutdown, it will migrate and backup data.
 
 ### Data Model
 The system will store the following data:
