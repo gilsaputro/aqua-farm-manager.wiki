@@ -5,6 +5,7 @@
 
 ### Architecture Overview
 The system will have the following components:
+- Vault: will store the secret of password and username for dependencies
 - API Endpoints: will handle the CRUD operations for farms and ponds and stat info
 - Middleware: will receive the requests from the API endpoints and trigger the APIs and send message to tracking_event
 - NSQ: a message queue that will receive messages from the middleware and store them for later consumption
