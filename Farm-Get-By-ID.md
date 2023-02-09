@@ -62,7 +62,7 @@ curl --location --request GET 'http://localhost:32001/v1/farms/3'
 }
 ```
 #### Bad Request
-- Desc : Error when the json request is broken
+- Desc : Error when the request is not int
 - Code : 400
 ```json
 {
