@@ -47,10 +47,10 @@ curl --location --request POST 'http://localhost:32001/v1/farms' \
 ```
 #### Duplicate Farm Name
 - Desc : Duplicate farm name
-- Code : 200
+- Code : 409
 ```json
 {
-    "code": 200,
+    "code": 409,
     "message": "Farm Already Exists"
 }
 ```
