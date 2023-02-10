@@ -55,11 +55,20 @@ curl --location --request DELETE 'http://localhost:32001/v1/farms' \
 ```
 #### Farm is Not Exists
 - Desc : Error when farm is not exists
-- Code : 200
+- Code : 404
 ```json
 {
-    "code": 200,
+    "code": 404,
     "message": "Farm Is Not Exists"
+}
+```
+#### Cannot delete farm wit exists ponds
+- Desc : Error when farm still have ponds
+- Code : 409
+```json
+{
+    "code": 409,
+    "message": "Cannot Delete Farm While Ponds Is Exists"
 }
 ```
 #### Bad Request
