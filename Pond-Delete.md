@@ -54,10 +54,10 @@ curl --location --request DELETE 'http://localhost:32001/v1/ponds' \
 ```
 #### Pond is Not Exists
 - Desc : Error when pond is not exists
-- Code : 200
+- Code : 404
 ```json
 {
-    "code": 200,
+    "code": 404,
     "message": "Pond Is Not Exists"
 }
 ```
