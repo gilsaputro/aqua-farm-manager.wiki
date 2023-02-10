@@ -42,10 +42,10 @@ curl --location --request DELETE 'http://localhost:32001/v1/farms/3'
 ```
 #### Farm Is Not Exists
 - Desc : When the farm id is not exists
-- Code : 200
+- Code : 404
 ```json
 {
-    "code": 200,
+    "code": 404,
     "message": "Farm Is Not Exists"
 }
 ```
