@@ -51,28 +51,28 @@ curl --location --request POST 'http://localhost:32001/v1/ponds' \
 ```
 #### Duplicate Pond Name
 - Desc : Duplicate Pond name
-- Code : 200
+- Code : 409
 ```json
 {
-    "code": 200,
+    "code": 409,
     "message": "Pond Is Already Exists"
 }
 ```
 #### Farm id is not exists
 - Desc : Farm id is not exists
-- Code : 200
+- Code : 404
 ```json
 {
-    "code": 200,
+    "code": 404,
     "message": "Farm Is Not Exists"
 }
 ```
 #### Farm is reach max number
 - Desc : Error when the move pond to max farm
-- Code : 200
+- Code : 409
 ```json
 {
-    "code": 200,
+    "code": 409,
     "message": "Farm Already Have Max Ponds"
 }
 ```
