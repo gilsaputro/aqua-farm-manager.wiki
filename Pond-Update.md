@@ -59,19 +59,19 @@ curl --location --request PUT 'http://localhost:32001/v1/ponds' \
 ```
 #### Farm not exists
 - Desc : Error when the farm id is not exists
-- Code : 200
+- Code : 409
 ```json
 {
-    "code": 200,
+    "code": 409,
     "message": "Farm Is Not Exists"
 }
 ```
 #### Farm is reach max number
 - Desc : Error when the move pond to max farm
-- Code : 200
+- Code : 409
 ```json
 {
-    "code": 200,
+    "code": 409,
     "message": "Farm Already Have Max Ponds"
 }
 ```
